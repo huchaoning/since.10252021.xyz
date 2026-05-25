@@ -2,175 +2,202 @@
 <html lang="zh-CN">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Since October 25, 2021</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Since October 25, 2021</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Love+Light&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Love+Light&display=swap" rel="stylesheet">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-        body {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background-color: #f5f0e8;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M0,0 h24 M0,0 v24' stroke='%23d1cbc0' stroke-width='0.8' fill='none'/%3E%3C/svg%3E");
-            background-size: 24px 24px;
-            background-position: 0 0;
-            font-family: 'Love Light', cursive;
-            color: #000000;
-            padding: 2rem;
-        }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #f5f0e8;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M0,0 h24 M0,0 v24' stroke='%23d1cbc0' stroke-width='0.8' fill='none'/%3E%3C/svg%3E");
+      background-size: 24px 24px;
+      background-position: 0 0;
+      font-family: 'Love Light', cursive;
+      color: #000000;
+      padding: 2rem;
+    }
 
-        .container {
-            width: 100%;
-            max-width: 900px;
-        }
+    .container {
+      width: 100%;
+      max-width: 900px;
+    }
 
-        .line {
-            margin-bottom: 1.5rem;
-        }
+    .line {
+      margin-bottom: 1.5rem;
+    }
 
-        .line1 {
-            font-size: clamp(1.8rem, 5vw, 3rem);
-            text-align: left;
-            font-weight: 400;
-        }
+    .line1 {
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      text-align: left;
+      font-weight: 400;
+    }
 
-        .line2 {
-            font-size: clamp(2.4rem, 6.5vw, 4rem);
-            font-weight: 550;
-            text-align: center;
-            opacity: 0;
-            animation: fadeIn 0.8s ease-out forwards;
-            animation-delay: 1.7s;
-        }
+    .line2 {
+      font-size: clamp(2.4rem, 6.5vw, 4rem);
+      font-weight: 550;
+      text-align: center;
+      opacity: 0;
+      animation: fadeIn 0.8s ease-out forwards;
+      animation-delay: 1.7s;
+    }
 
-        .line3 {
-            font-size: clamp(1.8rem, 5vw, 3rem);
-            text-align: right;
-            margin-top: 0.5rem;
-            font-weight: 400;
-        }
+    .line3 {
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      text-align: right;
+      margin-top: 0.5rem;
+      font-weight: 400;
+    }
 
-        .word {
-            display: inline-block;
-            opacity: 0;
-            animation: fadeIn 0.8s ease-out forwards;
-            white-space: nowrap;
-        }
+    .word {
+      display: inline-block;
+      opacity: 0;
+      animation: fadeIn 0.8s ease-out forwards;
+      white-space: nowrap;
+    }
 
-        .word1 {
-            animation-delay: 0.1s;
-        }
+    .word1 {
+      animation-delay: 0.1s;
+    }
 
-        .word2 {
-            animation-delay: 0.5s;
-        }
+    .word2 {
+      animation-delay: 0.5s;
+    }
 
-        .word3 {
-            animation-delay: 0.9s;
-        }
+    .word3 {
+      animation-delay: 0.9s;
+    }
 
-        .word4 {
-            animation-delay: 1.3s;
-        }
+    .word4 {
+      animation-delay: 1.3s;
+    }
 
-        .line3-part1 {
-            animation-delay: 2.1s;
-        }
+    .line3-part1 {
+      animation-delay: 2.1s;
+    }
 
-        .line3-part2 {
-            animation-delay: 2.5s;
-        }
+    .line3-part2 {
+      animation-delay: 2.5s;
+    }
 
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateX(4px);
-            }
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateX(4px);
+      }
 
-            to {
-                opacity: 1;
-                transform: translateX(0);
-            }
-        }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
 
-        @media (max-width: 600px) {
-            body {
-                padding: 1.5rem;
-            }
-        }
-    </style>
+    @media (max-width: 600px) {
+      body {
+        padding: 1.5rem;
+      }
+    }
+  </style>
 </head>
 
 <body>
-    <div class="container">
-        <div class="line line1">
-            <span class="word word1">Since </span>
-            <span class="word word2">October 25, 2021, </span>
-            <span class="word word3">we met, </span>
-            <span class="word word4">we have shared </span>
-        </div>
-        <div class="line line2" id="counter"></div>
-        <div class="line line3">
-            <span class="word line3-part1">— trusting it will end only </span>
-            <span class="word line3-part2">when the last star fades. </span>
-        </div>
+  <div class="container">
+    <div class="line line1">
+      <span class="word word1">Since </span>
+      <span class="word word2">October 25, 2021, </span>
+      <span class="word word3">we met, </span>
+      <span class="word word4">we have shared </span>
     </div>
+    <div class="line line2" id="counter"></div>
+    <div class="line line3">
+      <span class="word line3-part1">— trusting it will end only </span>
+      <span class="word line3-part2">when the last star fades. </span>
+    </div>
+  </div>
 
-    <script>
-        const startDate = new Date(2021, 9, 25);
+  <script>
+    const startDate = new Date(2021, 9, 25);
+    let lastDisplayedText = "";
 
-        function updateCounter() {
-            const now = new Date();
-            const startDay = new Date(startDate.getFullYear(), startDate.getMonth(), startDate.getDate());
-            const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-            const diffTime = today - startDay;
-            const totalDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+    function updateCounter() {
+      const now = new Date();
+      const startDay = new Date(startDate.getFullYear(), startDate.getMonth(), startDate.getDate());
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const diffTime = today - startDay;
+      const totalDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
 
-            let years = 0, months = 0, days = totalDays;
-            let tempDate = new Date(startDay);
+      let years = 0, months = 0, days = totalDays;
+      let tempDate = new Date(startDay);
 
-            while (true) {
-                const nextYear = new Date(tempDate);
-                nextYear.setFullYear(tempDate.getFullYear() + 1);
-                if (nextYear <= today) {
-                    years++;
-                    tempDate = nextYear;
-                } else {
-                    break;
-                }
-            }
-            while (true) {
-                const nextMonth = new Date(tempDate);
-                nextMonth.setMonth(tempDate.getMonth() + 1);
-                if (nextMonth <= today) {
-                    months++;
-                    tempDate = nextMonth;
-                } else {
-                    break;
-                }
-            }
-            const remainingDays = Math.floor((today - tempDate) / (1000 * 60 * 60 * 24));
-            days = remainingDays;
-
-            document.getElementById('counter').innerHTML =
-                `${years}&nbsp;years, ${months}&nbsp;months, and ${days}&nbsp;days`;
+      while (true) {
+        const nextYear = new Date(tempDate);
+        nextYear.setFullYear(tempDate.getFullYear() + 1);
+        if (nextYear <= today) {
+          years++;
+          tempDate = nextYear;
+        } else {
+          break;
         }
+      }
+      while (true) {
+        const nextMonth = new Date(tempDate);
+        nextMonth.setMonth(tempDate.getMonth() + 1);
+        if (nextMonth <= today) {
+          months++;
+          tempDate = nextMonth;
+        } else {
+          break;
+        }
+      }
+      const remainingDays = Math.floor((today - tempDate) / (1000 * 60 * 60 * 24));
+      days = remainingDays;
 
-        updateCounter();
-        setInterval(updateCounter, 1000);
-    </script>
+      let textParts = [];
+      textParts.push(`${years}&nbsp;years`);
+
+      if (months === 1) {
+        textParts.push(`${months}&nbsp;month`);
+      } else if (months > 1) {
+        textParts.push(`${months}&nbsp;months`);
+      }
+
+      if (days === 1) {
+        textParts.push(`${days}&nbsp;day`);
+      } else if (days > 1) {
+        textParts.push(`${days}&nbsp;days`);
+      }
+
+      let resultText = "";
+      if (textParts.length === 1) {
+        resultText = textParts[0];
+      } else if (textParts.length === 2) {
+        resultText = `${textParts[0]}, and ${textParts[1]}`;
+      } else if (textParts.length === 3) {
+        resultText = `${textParts[0]}, ${textParts[1]}, and ${textParts[2]}`;
+      }
+
+      if (resultText !== lastDisplayedText) {
+        document.getElementById('counter').innerHTML = resultText;
+        lastDisplayedText = resultText;
+      }
+    }
+
+    updateCounter();
+    setInterval(updateCounter, 500); 
+  </script>
 </body>
 
 </html>
